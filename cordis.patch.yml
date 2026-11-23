@@ -1,0 +1,3 @@
+- insert:
+    - id: loopback-preview
+      name: dsh-plugin-loopback-preview
